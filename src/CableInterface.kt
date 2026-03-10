@@ -1,0 +1,3 @@
+interface Print{
+    fun ShowInfo()
+}
